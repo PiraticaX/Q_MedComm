@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pqcrypto
+python-multipart
+cryptography
